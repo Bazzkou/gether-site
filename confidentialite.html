@@ -5,84 +5,121 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gether — Politique de confidentialité</title>
 <style>
-  :root{
-    --nuit:#2A1760;--violet:#7166DC;--lavande:#EFEDFB;
-    --encre:#1C1A26;--gris:#6B6880;--fond:#FCFBFF;
+  :root {
+    --ink: #1a1725;
+    --muted: #5f5a70;
+    --accent: #3d2f6b;
+    --rule: #e4e0ec;
+    --bg: #ffffff;
   }
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    background:var(--fond);color:var(--encre);line-height:1.65}
-  header{background:var(--nuit);color:#fff;padding:40px 24px}
-  header .inner,main{max-width:42rem;margin:0 auto}
-  h1{font-size:1.6rem;font-weight:800;letter-spacing:-0.01em}
-  header p{color:#D9D3F2;margin-top:6px;font-size:.95rem}
-  main{padding:40px 24px 72px}
-  h2{font-size:1.1rem;color:var(--nuit);margin:32px 0 8px;font-weight:700}
-  p,li{margin:0 0 10px;color:var(--encre)}
-  ul{padding-left:1.2rem;margin-bottom:12px}
-  li{margin-bottom:6px}
-  a{color:var(--violet);text-decoration:none;font-weight:600}
-  a:hover{text-decoration:underline}
-  .muted{color:var(--gris);font-size:.92rem}
-  footer{border-top:1px solid #E7E4F5;padding:24px;text-align:center;font-size:.9rem;color:var(--gris)}
-  footer a{font-weight:600}
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #ece9f2;
+      --muted: #a09aae;
+      --accent: #b9a8ff;
+      --rule: #2c2838;
+      --bg: #14121c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 3rem 1.25rem 4rem;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin: 0 0 .5rem;
+    letter-spacing: -0.02em;
+  }
+  h2 {
+    font-size: 1.15rem;
+    margin: 2.75rem 0 .75rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    letter-spacing: -0.01em;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: .95rem;
+    margin: 0 0 2rem;
+  }
+  p, li { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: .5rem; }
+  a { color: var(--accent); }
+  strong { font-weight: 600; }
+  .lede { font-size: 1.05rem; }
+  footer {
+    margin-top: 3.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .95rem;
+  }
 </style>
 </head>
 <body>
-<header>
-  <div class="inner">
-    <h1>Politique de confidentialité</h1>
-    <p>Gether · Dernière mise à jour : juillet 2026</p>
-  </div>
-</header>
 <main>
-  <p>Gether est une application mobile qui permet de découvrir, créer et rejoindre des activités sportives et sociales près de chez soi. Cette page explique quelles données l'app collecte, pourquoi, et quels sont tes droits. Le principe général : Gether ne collecte que ce qui est nécessaire au fonctionnement de l'app, ne vend aucune donnée et n'affiche aucune publicité.</p>
 
-  <h2>Responsable du traitement</h2>
-  <p>L'application Gether est éditée par Alexandre Galiay, développeur indépendant basé en France.<br>
-  Contact : <a href="mailto:getherto.off@gmail.com">getherto.off@gmail.com</a></p>
+<h1>Politique de confidentialité</h1>
+<p class="meta">Gether · Dernière mise à jour : août 2026</p>
 
-  <h2>Données collectées</h2>
-  <ul>
-    <li><strong>Compte</strong> : adresse e-mail et pseudo. Si tu utilises Sign in with Apple ou Google, nous recevons l'identifiant fourni par Apple ou Google (et l'e-mail associé, éventuellement masqué par Apple si tu choisis cette option).</li>
-    <li><strong>Photo de profil</strong> (facultative) : l'image que tu choisis d'ajouter à ton profil.</li>
-    <li><strong>Contenu que tu crées</strong> : les activités que tu publies (titre, description, tags, lieu, date, horaires), tes messages dans les conversations d'activités, tes demandes de participation.</li>
-    <li><strong>Position</strong> : ta position est utilisée sur ton appareil pour afficher les activités autour de toi et vérifier qu'une activité est créée près de ta position. Elle n'est pas enregistrée sur nos serveurs. En revanche, le lieu d'une activité que tu crées (le point que tu choisis sur la carte) est enregistré, puisqu'il fait partie de l'activité.</li>
-    <li><strong>Notifications</strong> : un jeton technique de notification (push token) associé à ton compte, pour t'envoyer les notifications de l'app (nouveau message, demande reçue, demande acceptée).</li>
-    <li><strong>Langue</strong> : la langue de l'app, pour t'envoyer les notifications dans ta langue.</li>
-  </ul>
-  <p>Gether ne collecte pas de données de santé, de contacts, d'historique de navigation, et ne suit pas ton activité dans d'autres apps ou sites (pas de tracking publicitaire).</p>
+<p class="lede">Gether est une application mobile qui permet de découvrir, créer et rejoindre des activités sportives et sociales près de chez soi. Cette page explique quelles données l'app collecte, pourquoi, et quels sont tes droits. Le principe général : Gether ne collecte que ce qui est nécessaire au fonctionnement de l'app, ne vend aucune donnée et n'affiche aucune publicité.</p>
 
-  <h2>Finalités et base légale</h2>
-  <p>Ces données servent uniquement à faire fonctionner le service : créer ton compte, afficher les activités et leurs participants, permettre les conversations, envoyer les notifications que l'app génère. La base légale est l'exécution du contrat (fournir le service que tu utilises) et, pour les notifications, ton consentement — tu peux les refuser ou les désactiver à tout moment dans les réglages iOS.</p>
+<h2>Responsable du traitement</h2>
+<p>L'application Gether est éditée par un développeur indépendant établi en France. L'identité complète du responsable de traitement peut être obtenue sur simple demande à l'adresse ci-dessous.<br>
+Contact : <a href="mailto:getherto.off@gmail.com">getherto.off@gmail.com</a></p>
 
-  <h2>Hébergement et sous-traitants</h2>
-  <p>Les données sont hébergées sur Google Firebase (Google Ireland Limited), sur des serveurs situés dans l'Union européenne (région <em>europe-west</em>). Les notifications sont acheminées via le service de notifications d'Expo et d'Apple. L'authentification peut passer par Apple (Sign in with Apple) ou Google (Google Sign-In) selon ton choix. Ces prestataires agissent comme sous-traitants techniques et n'utilisent pas tes données à leurs propres fins.</p>
+<h2>Données collectées</h2>
+<ul>
+  <li><strong>Compte</strong> : adresse e-mail et pseudo. Si tu utilises Sign in with Apple ou Google, nous recevons l'identifiant fourni par Apple ou Google (et l'e-mail associé, éventuellement masqué par Apple si tu choisis cette option).</li>
+  <li><strong>Photo de profil</strong> (facultative) : l'image que tu choisis d'ajouter à ton profil.</li>
+  <li><strong>Contenu que tu crées</strong> : les activités que tu publies (titre, description, tags, lieu, date, horaires), tes messages dans les conversations d'activités, tes demandes de participation.</li>
+  <li><strong>Position</strong> : ta position est utilisée sur ton appareil pour afficher les activités autour de toi et vérifier qu'une activité est créée près de ta position. Elle n'est pas enregistrée sur nos serveurs. En revanche, le lieu d'une activité que tu crées (le point que tu choisis sur la carte) est enregistré, puisqu'il fait partie de l'activité.</li>
+  <li><strong>Notifications</strong> : un jeton technique de notification (push token) associé à ton compte, pour t'envoyer les notifications de l'app (nouveau message, demande reçue, demande acceptée).</li>
+  <li><strong>Langue</strong> : la langue de l'app, pour t'envoyer les notifications dans ta langue.</li>
+</ul>
 
-  <h2>Visibilité de tes contenus</h2>
-  <p>Gether est une app sociale : ton pseudo, ta photo de profil et les activités que tu crées sont visibles par les autres utilisateurs connectés. Les messages d'une activité ne sont visibles que par ses participants. Ton adresse e-mail n'est jamais visible par les autres utilisateurs.</p>
+<p>Gether ne collecte pas de données de santé, de contacts, d'historique de navigation, et ne suit pas ton activité dans d'autres apps ou sites (pas de tracking publicitaire).</p>
 
-  <h2>Durée de conservation</h2>
-  <p>Tes données sont conservées tant que ton compte existe. Si tu supprimes ton compte, l'ensemble de tes données (profil, photo, activités que tu héberges et leurs conversations, participations) est supprimé immédiatement et définitivement.</p>
+<h2>Finalités et base légale</h2>
+<p>Ces données servent uniquement à faire fonctionner le service : créer ton compte, afficher les activités et leurs participants, permettre les conversations, envoyer les notifications que l'app génère. La base légale est l'exécution du contrat (fournir le service que tu utilises) et, pour les notifications, ton consentement — tu peux les refuser ou les désactiver à tout moment dans les réglages iOS.</p>
 
-  <h2>Tes droits</h2>
-  <p>Conformément au RGPD, tu disposes d'un droit d'accès, de rectification, d'effacement, de portabilité et d'opposition sur tes données.</p>
-  <ul>
-    <li><strong>Suppression</strong> : directement dans l'app, Profil → Supprimer mon compte. Immédiat et irréversible.</li>
-    <li><strong>Autres demandes</strong> : écris à <a href="mailto:getherto.off@gmail.com">getherto.off@gmail.com</a> — réponse sous 30 jours au plus.</li>
-    <li>Tu peux également introduire une réclamation auprès de la CNIL (<a href="https://www.cnil.fr" rel="noopener">cnil.fr</a>).</li>
-  </ul>
+<h2>Hébergement et sous-traitants</h2>
+<p>Les données sont hébergées sur Google Firebase (Google Ireland Limited), sur des serveurs situés dans l'Union européenne (région <em>europe-west</em>). Les notifications sont acheminées via le service de notifications d'Expo et d'Apple. L'authentification peut passer par Apple (Sign in with Apple) ou Google (Google Sign-In) selon ton choix. Ces prestataires agissent comme sous-traitants techniques et n'utilisent pas tes données à leurs propres fins.</p>
 
-  <h2>Mineurs</h2>
-  <p>Gether n'est pas destinée aux enfants. L'app est réservée aux utilisateurs de 15 ans et plus, conformément à l'âge de la majorité numérique en France.</p>
+<h2>Visibilité de tes contenus</h2>
+<p>Gether est une app sociale : ton pseudo, ta photo de profil et les activités que tu crées sont visibles par les autres utilisateurs connectés. Les messages d'une activité ne sont visibles que par ses participants. Ton adresse e-mail n'est jamais visible par les autres utilisateurs.</p>
 
-  <h2>Évolutions de cette politique</h2>
-  <p>Si cette politique évolue, la date de mise à jour en haut de cette page sera modifiée et les changements importants seront signalés dans l'app.</p>
+<h2>Durée de conservation</h2>
+<p>Tes données sont conservées tant que ton compte existe. Si tu supprimes ton compte, tes données (profil, photo, activités que tu héberges et leurs conversations, participations) sont supprimées immédiatement. Les messages que tu as envoyés dans les activités d'autres utilisateurs sont dissociés de ton compte et peuvent être supprimés sur demande à <a href="mailto:getherto.off@gmail.com">getherto.off@gmail.com</a>.</p>
 
-  <p class="muted">Version de juillet 2026.</p>
-</main>
+<h2>Tes droits</h2>
+<p>Conformément au RGPD, tu disposes d'un droit d'accès, de rectification, d'effacement, de portabilité et d'opposition sur tes données.</p>
+<ul>
+  <li><strong>Suppression</strong> : directement dans l'app, Profil → Supprimer mon compte. Immédiat et irréversible.</li>
+  <li><strong>Autres demandes</strong> : écris à <a href="mailto:getherto.off@gmail.com">getherto.off@gmail.com</a> — réponse sous 30 jours au plus.</li>
+  <li>Tu peux également introduire une réclamation auprès de la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</li>
+</ul>
+
+<h2>Mineurs</h2>
+<p>Gether n'est pas destinée aux mineurs. L'application est réservée aux personnes de 18 ans et plus.</p>
+
+<h2>Évolutions de cette politique</h2>
+<p>Si cette politique évolue, la date de mise à jour en haut de cette page sera modifiée et les changements importants seront signalés dans l'app.</p>
+
 <footer>
-  <p><a href="index.html">← Retour au site Gether</a> · <a href="mailto:getherto.off@gmail.com">Contact</a></p>
+Version d'août 2026 · <a href="https://bazzkou.github.io/gether-site/cgu.html">Conditions générales d'utilisation</a> · <a href="https://bazzkou.github.io/gether-site/index.html">← Retour au site Gether</a> · <a href="mailto:getherto.off@gmail.com">Contact</a>
 </footer>
+
+</main>
 </body>
 </html>
